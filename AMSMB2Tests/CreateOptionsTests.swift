@@ -8,12 +8,12 @@
 //
 
 import XCTest
+@testable import AMSMB2
 #if canImport(Darwin)
 import Darwin
 #else
 import Glibc
 #endif
-@testable import AMSMB2
 
 final class CreateOptionsTests: XCTestCase {
     func testO_SYNCAloneEmitsNoIntermediateBuffering() {

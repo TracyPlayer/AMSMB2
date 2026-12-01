@@ -9,12 +9,12 @@
 
 import Atomics
 import XCTest
+@testable import AMSMB2
 #if canImport(Darwin)
 @preconcurrency import Darwin
 #else
 import FoundationNetworking
 #endif
-@testable import AMSMB2
 
 private func folderName(postfix: String = "", name: String = #function) -> String {
     "\(name.trimmingCharacters(in: .init(charactersIn: "()")))\(postfix)"

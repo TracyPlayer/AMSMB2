@@ -639,12 +639,10 @@ extension SMB2FileHandle {
                 } else {
                     self = .openIfExists
                 }
+            } else if options.contains(.truncate) {
+                self = .overwrite
             } else {
-                if options.contains(.truncate) {
-                    self = .overwrite
-                } else {
-                    self = .open
-                }
+                self = .open
             }
         }
         

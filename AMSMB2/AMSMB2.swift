@@ -8,17 +8,17 @@
 //
 
 import Foundation
+import SMB2
 #if !canImport(Darwin)
 import FoundationNetworking
 #endif
-import SMB2
 #if canImport(System)
 import System
 #else
 import SystemPackage
 #endif
 
-// Implements SMB2 File operations.
+/// Implements SMB2 File operations.
 #if canImport(Darwin)
 @objc(AMSMB2Manager)
 #endif
